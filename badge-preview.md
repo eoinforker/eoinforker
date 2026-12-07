@@ -1,6 +1,6 @@
 # gitsquashed README badge: versions to compare
 
-A private working page. Nothing here is on the profile yet.
+A working page for comparing versions. None of these are on the profile yet.
 
 ## 1. Default (ribbons, total, streak, rough percentile)
 
